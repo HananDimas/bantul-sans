@@ -8,7 +8,7 @@ from fontTools.cu2qu import curves_to_quadratic
 from fontTools.agl import UV2AGL
 from fontTools.ttLib import TTFont,newTable
 from fontTools.feaLib.builder import addOpenTypeFeaturesFromString as fea
-FAM='Bantul Sans';VER='1.300'
+FAM='Bantul Sans';VER='1.301'
 CM={0x3b1 if 0 else 0xb5:'mu',0x3bc:'mu',0x2212:'minus',0x2022:'bullet',0xa0:'space',0x2010:'hyphen',0x2011:'hyphen',0x2032:'quotesingle',0x2033:'quotedbl',0xb9:'onesuperior',0xb2:'twosuperior',0xb3:'threesuperior',0x237:'dotlessj',0x2bf:'ayn',0x2be:'hamza',0x2bb:'quoteleft',0x2bc:'quoteright',0x2192:'arrowright',0x2190:'arrowleft',0x2191:'arrowup',0x2193:'arrowdown',0xb8:'cedilla',0xaf:'macron',0xa8:'dieresis',0x2122:'trademark'}
 def nm(k):return k if len(k)>1 else UV2AGL.get(ord(k),'uni%04X'%ord(k))
 FEA='''languagesystem DFLT dflt; languagesystem latn dflt;
@@ -104,7 +104,7 @@ def font(R,X,wt,style,var=False):
     fb.setupHorizontalMetrics({g:(mt[g],getattr(gl[g],'xMin',0) or 0) for g in order})
     asc,dsc=980,-260;fb.setupHorizontalHeader(ascent=asc,descent=dsc)
     rib=style in('Regular','Bold');ps=FAM.replace(' ','')+'-'+style
-    nd=dict(copyright='Copyright 2026 Bantul Sans',familyName=FAM if rib else f'{FAM} {style}',styleName=style if rib else 'Regular',uniqueFontIdentifier=f'{VER};{ps}',fullName=f'{FAM} {style}',version=f'Version {VER}',psName=ps,description='Original geometric sans serif, inspired by the spirit of Plus Jakarta Sans. Drawn from scratch.')
+    nd=dict(copyright='Copyright 2026 The Bantul Sans Project Authors (https://github.com/HananDimas/bantul-sans)',designer='Hanan Dimas Prasetya',licenseDescription='This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org',licenseInfoURL='https://openfontlicense.org',familyName=FAM if rib else f'{FAM} {style}',styleName=style if rib else 'Regular',uniqueFontIdentifier=f'{VER};{ps}',fullName=f'{FAM} {style}',version=f'Version {VER}',psName=ps,description='Original geometric sans serif, inspired by the spirit of Plus Jakarta Sans. Drawn from scratch.')
     if not rib:nd.update(typographicFamily=FAM,typographicSubfamily=style)
     if var:nd['variationsPostScriptNamePrefix']='BantulSans'
     fb.setupNameTable(nd)
@@ -112,7 +112,7 @@ def font(R,X,wt,style,var=False):
       ulUnicodeRange1=0x80000007|0,ulCodePageRange1=0x93)
     fb.font['OS/2'].recalcAvgCharWidth(fb.font);fb.font['OS/2'].recalcUnicodeRanges(fb.font)
     fb.setupPost(underlinePosition=-110,underlineThickness=60)
-    fb.font['head'].macStyle=1 if style=='Bold' else 0;fb.font['head'].fontRevision=1.3
+    fb.font['head'].macStyle=1 if style=='Bold' else 0;fb.font['head'].fontRevision=1.301
     fea(fb.font,FEA+markfea(X))
     from fontTools.ttLib.tables import ttProgram
     p=newTable('prep');p.program=ttProgram.Program();p.program.fromBytecode(bytes([0xB8,1,0xFF,0x85,0xB0,4,0x8D]));fb.font['prep']=p
