@@ -5,9 +5,9 @@
   <outline>
     <contour>
       <point x="292.9" y="-90.0" type="line"/>
-      <point x="16.0" y="745.0" type="line"/>
-      <point x="69.1" y="745.0" type="line"/>
       <point x="346.0" y="-90.0" type="line"/>
+      <point x="69.1" y="745.0" type="line"/>
+      <point x="16.0" y="745.0" type="line"/>
     </contour>
   </outline>
 </glyph>

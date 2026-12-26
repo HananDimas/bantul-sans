@@ -1,6 +1,7 @@
 """Write the UFO masters and designspace from the drawing code."""
 import os,re,shutil,sys
 from glyphs import make
+from geo import rev as flip
 from build import FEA,CCMP,nm,FAM,VER
 from fontTools.ttLib import TTFont
 from fontTools.ufoLib import UFOWriter
@@ -39,9 +40,10 @@ for (st,wt,w),X in zip(MASTERS,Xs):
             if c=='TOP':an.append(dict(name='top',x=0,y=h))
         for c,(x,y) in X.base.get(k,{}).items():an.append(dict(name=ANC[c],x=x,y=y))
         if an:o.anchors=an
+        if len(g.c)>1:o.lib={'public.truetype.overlap':True}
         def draw(pen,g=g):
             r=lambda q:(round(float(q[0]),2),round(float(q[1]),2))
-            for c in g.c:
+            for c in (flip(c) for c in g.c):   # UFO: kontur luar berlawanan arah jarum jam
                 pts=[]
                 for t,s in c:
                     if t=='C':pts+=[(r(s[1]),None),(r(s[2]),None),(r(s[3]),'curve')]

@@ -4,58 +4,64 @@
   <unicode hex="00A3"/>
   <outline>
     <contour>
-      <point x="600.58" y="555.38" type="curve"/>
-      <point x="445.09" y="524.76" type="line"/>
-      <point x="439.97" y="541.88"/>
-      <point x="430.39" y="558.59"/>
-      <point x="416.2" y="569.76" type="curve"/>
-      <point x="407.3" y="576.75"/>
-      <point x="397.39" y="580.99"/>
-      <point x="386.01" y="581.0" type="curve"/>
-      <point x="365.89" y="580.99"/>
-      <point x="347.97" y="573.47"/>
-      <point x="333.56" y="559.44" type="curve"/>
-      <point x="314.89" y="541.21"/>
-      <point x="306.02" y="515.81"/>
-      <point x="306.0" y="490.0" type="curve"/>
-      <point x="306.0" y="167.99" type="line"/>
-      <point x="305.97" y="121.96"/>
-      <point x="290.43" y="77.92"/>
-      <point x="256.98" y="45.53" type="curve"/>
-      <point x="216.41" y="6.4"/>
-      <point x="158.03" y="-6.98"/>
-      <point x="103.81" y="6.94" type="curve"/>
-      <point x="152.19" y="130.86" type="line"/>
-      <point x="142.55" y="133.32"/>
-      <point x="133.76" y="128.46"/>
-      <point x="134.52" y="129.19" type="curve"/>
-      <point x="143.29" y="137.68"/>
-      <point x="145.99" y="156.59"/>
-      <point x="146.0" y="168.0" type="curve"/>
-      <point x="146.0" y="490.01" type="line"/>
-      <point x="146.05" y="548.22"/>
-      <point x="169.03" y="602.03"/>
-      <point x="210.64" y="642.66" type="curve"/>
-      <point x="257.47" y="688.25"/>
-      <point x="321.11" y="710.95"/>
-      <point x="386.01" y="711.0" type="curve"/>
-      <point x="437.26" y="710.96"/>
-      <point x="487.05" y="694.92"/>
-      <point x="527.47" y="663.18" type="curve"/>
-      <point x="562.59" y="635.53"/>
+      <point x="600.58" y="555.38" type="line"/>
       <point x="587.79" y="598.18"/>
+      <point x="562.59" y="635.53"/>
+      <point x="527.47" y="663.18" type="curve"/>
+      <point x="487.05" y="694.92"/>
+      <point x="437.26" y="710.96"/>
+      <point x="386.01" y="711.0" type="curve"/>
+      <point x="321.11" y="710.95"/>
+      <point x="257.47" y="688.25"/>
+      <point x="210.64" y="642.66" type="curve"/>
+      <point x="169.03" y="602.03"/>
+      <point x="146.05" y="548.22"/>
+      <point x="146.0" y="490.01" type="curve"/>
+      <point x="146.0" y="168.0" type="line"/>
+      <point x="145.99" y="156.59"/>
+      <point x="143.29" y="137.68"/>
+      <point x="134.52" y="129.19" type="curve"/>
+      <point x="133.76" y="128.46"/>
+      <point x="142.55" y="133.32"/>
+      <point x="152.19" y="130.86" type="curve"/>
+      <point x="103.81" y="6.94" type="line"/>
+      <point x="158.03" y="-6.98"/>
+      <point x="216.41" y="6.4"/>
+      <point x="256.98" y="45.53" type="curve"/>
+      <point x="290.43" y="77.92"/>
+      <point x="305.97" y="121.96"/>
+      <point x="306.0" y="167.99" type="curve"/>
+      <point x="306.0" y="490.0" type="line"/>
+      <point x="306.02" y="515.81"/>
+      <point x="314.89" y="541.21"/>
+      <point x="333.56" y="559.44" type="curve"/>
+      <point x="347.97" y="573.47"/>
+      <point x="365.89" y="580.99"/>
+      <point x="386.01" y="581.0" type="curve"/>
+      <point x="397.39" y="580.99"/>
+      <point x="407.3" y="576.75"/>
+      <point x="416.2" y="569.76" type="curve"/>
+      <point x="430.39" y="558.59"/>
+      <point x="439.97" y="541.88"/>
+      <point x="445.09" y="524.76" type="curve"/>
     </contour>
     <contour>
       <point x="60.0" y="0.0" type="line"/>
-      <point x="60.0" y="130.0" type="line"/>
-      <point x="610.0" y="130.0" type="line"/>
       <point x="610.0" y="0.0" type="line"/>
+      <point x="610.0" y="130.0" type="line"/>
+      <point x="60.0" y="130.0" type="line"/>
     </contour>
     <contour>
       <point x="50.0" y="253.7" type="line"/>
-      <point x="50.0" y="334.3" type="line"/>
-      <point x="480.0" y="334.3" type="line"/>
       <point x="480.0" y="253.7" type="line"/>
+      <point x="480.0" y="334.3" type="line"/>
+      <point x="50.0" y="334.3" type="line"/>
     </contour>
   </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
 </glyph>

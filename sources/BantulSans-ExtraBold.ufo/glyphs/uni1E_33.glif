@@ -8,35 +8,41 @@
   <outline>
     <contour>
       <point x="54.0" y="0.0" type="line"/>
-      <point x="54.0" y="745.0" type="line"/>
-      <point x="216.0" y="745.0" type="line"/>
       <point x="216.0" y="0.0" type="line"/>
+      <point x="216.0" y="745.0" type="line"/>
+      <point x="54.0" y="745.0" type="line"/>
     </contour>
     <contour>
       <point x="110.7" y="154.28" type="line"/>
-      <point x="404.84" y="532.0" type="line"/>
-      <point x="594.0" y="532.0" type="line"/>
       <point x="299.86" y="154.28" type="line"/>
+      <point x="594.0" y="532.0" type="line"/>
+      <point x="404.84" y="532.0" type="line"/>
     </contour>
     <contour>
       <point x="238.02" y="196.32" type="line"/>
-      <point x="334.74" y="320.52" type="line"/>
-      <point x="602.0" y="0.0" type="line"/>
       <point x="401.72" y="0.0" type="line"/>
+      <point x="602.0" y="0.0" type="line"/>
+      <point x="334.74" y="320.52" type="line"/>
     </contour>
     <contour>
       <point x="244.0" y="-146.0" type="curve"/>
-      <point x="244.0" y="-99.61"/>
-      <point x="281.61" y="-62.0"/>
-      <point x="328.0" y="-62.0" type="curve"/>
-      <point x="374.39" y="-62.0"/>
-      <point x="412.0" y="-99.61"/>
-      <point x="412.0" y="-146.0" type="curve"/>
-      <point x="412.0" y="-192.39"/>
-      <point x="374.39" y="-230.0"/>
-      <point x="328.0" y="-230.0" type="curve"/>
-      <point x="281.61" y="-230.0"/>
       <point x="244.0" y="-192.39"/>
+      <point x="281.61" y="-230.0"/>
+      <point x="328.0" y="-230.0" type="curve"/>
+      <point x="374.39" y="-230.0"/>
+      <point x="412.0" y="-192.39"/>
+      <point x="412.0" y="-146.0" type="curve"/>
+      <point x="412.0" y="-99.61"/>
+      <point x="374.39" y="-62.0"/>
+      <point x="328.0" y="-62.0" type="curve"/>
+      <point x="281.61" y="-62.0"/>
+      <point x="244.0" y="-99.61"/>
     </contour>
   </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
 </glyph>

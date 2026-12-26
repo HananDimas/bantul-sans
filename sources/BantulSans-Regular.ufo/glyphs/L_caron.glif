@@ -5,21 +5,27 @@
   <outline>
     <contour>
       <point x="73.2" y="0.0" type="line"/>
-      <point x="73.2" y="700.0" type="line"/>
-      <point x="154.4" y="700.0" type="line"/>
       <point x="154.4" y="0.0" type="line"/>
+      <point x="154.4" y="700.0" type="line"/>
+      <point x="73.2" y="700.0" type="line"/>
     </contour>
     <contour>
       <point x="113.8" y="0.0" type="line"/>
-      <point x="113.8" y="69.6" type="line"/>
-      <point x="507.6" y="69.6" type="line"/>
       <point x="507.6" y="0.0" type="line"/>
+      <point x="507.6" y="69.6" type="line"/>
+      <point x="113.8" y="69.6" type="line"/>
     </contour>
     <contour>
       <point x="260.4" y="700.0" type="line"/>
-      <point x="333.2" y="700.0" type="line"/>
-      <point x="298.26" y="502.0" type="line"/>
       <point x="263.31" y="502.0" type="line"/>
+      <point x="298.26" y="502.0" type="line"/>
+      <point x="333.2" y="700.0" type="line"/>
     </contour>
   </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
 </glyph>

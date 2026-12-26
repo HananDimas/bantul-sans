@@ -8,15 +8,21 @@
   <outline>
     <contour>
       <point x="54.0" y="0.0" type="line"/>
-      <point x="54.0" y="532.0" type="line"/>
-      <point x="216.0" y="532.0" type="line"/>
       <point x="216.0" y="0.0" type="line"/>
+      <point x="216.0" y="532.0" type="line"/>
+      <point x="54.0" y="532.0" type="line"/>
     </contour>
     <contour>
       <point x="223.0" y="584.0" type="line"/>
-      <point x="109.0" y="584.0" type="line"/>
-      <point x="15.0" y="720.0" type="line"/>
       <point x="155.0" y="720.0" type="line"/>
+      <point x="15.0" y="720.0" type="line"/>
+      <point x="109.0" y="584.0" type="line"/>
     </contour>
   </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
 </glyph>

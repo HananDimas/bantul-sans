@@ -8,35 +8,41 @@
   <outline>
     <contour>
       <point x="293.71" y="700.0" type="line"/>
-      <point x="470.29" y="700.0" type="line"/>
-      <point x="182.58" y="0.0" type="line"/>
       <point x="6.0" y="0.0" type="line"/>
+      <point x="182.58" y="0.0" type="line"/>
+      <point x="470.29" y="700.0" type="line"/>
     </contour>
     <contour>
       <point x="293.71" y="700.0" type="line"/>
-      <point x="470.29" y="700.0" type="line"/>
-      <point x="758.0" y="0.0" type="line"/>
       <point x="581.42" y="0.0" type="line"/>
+      <point x="758.0" y="0.0" type="line"/>
+      <point x="470.29" y="700.0" type="line"/>
     </contour>
     <contour>
       <point x="174.85" y="128.0" type="line"/>
-      <point x="174.85" y="255.84" type="line"/>
-      <point x="589.15" y="255.84" type="line"/>
       <point x="589.15" y="128.0" type="line"/>
+      <point x="589.15" y="255.84" type="line"/>
+      <point x="174.85" y="255.84" type="line"/>
     </contour>
     <contour>
       <point x="298.0" y="-146.0" type="curve"/>
-      <point x="298.0" y="-99.61"/>
-      <point x="335.61" y="-62.0"/>
-      <point x="382.0" y="-62.0" type="curve"/>
-      <point x="428.39" y="-62.0"/>
-      <point x="466.0" y="-99.61"/>
-      <point x="466.0" y="-146.0" type="curve"/>
-      <point x="466.0" y="-192.39"/>
-      <point x="428.39" y="-230.0"/>
-      <point x="382.0" y="-230.0" type="curve"/>
-      <point x="335.61" y="-230.0"/>
       <point x="298.0" y="-192.39"/>
+      <point x="335.61" y="-230.0"/>
+      <point x="382.0" y="-230.0" type="curve"/>
+      <point x="428.39" y="-230.0"/>
+      <point x="466.0" y="-192.39"/>
+      <point x="466.0" y="-146.0" type="curve"/>
+      <point x="466.0" y="-99.61"/>
+      <point x="428.39" y="-62.0"/>
+      <point x="382.0" y="-62.0" type="curve"/>
+      <point x="335.61" y="-62.0"/>
+      <point x="298.0" y="-99.61"/>
     </contour>
   </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
 </glyph>

@@ -5,17 +5,17 @@
   <outline>
     <contour>
       <point x="-84.0" y="-146.0" type="curve"/>
-      <point x="-84.0" y="-99.61"/>
-      <point x="-46.39" y="-62.0"/>
-      <point x="0.0" y="-62.0" type="curve"/>
-      <point x="46.39" y="-62.0"/>
-      <point x="84.0" y="-99.61"/>
-      <point x="84.0" y="-146.0" type="curve"/>
-      <point x="84.0" y="-192.39"/>
-      <point x="46.39" y="-230.0"/>
-      <point x="0.0" y="-230.0" type="curve"/>
-      <point x="-46.39" y="-230.0"/>
       <point x="-84.0" y="-192.39"/>
+      <point x="-46.39" y="-230.0"/>
+      <point x="0.0" y="-230.0" type="curve"/>
+      <point x="46.39" y="-230.0"/>
+      <point x="84.0" y="-192.39"/>
+      <point x="84.0" y="-146.0" type="curve"/>
+      <point x="84.0" y="-99.61"/>
+      <point x="46.39" y="-62.0"/>
+      <point x="0.0" y="-62.0" type="curve"/>
+      <point x="-46.39" y="-62.0"/>
+      <point x="-84.0" y="-99.61"/>
     </contour>
   </outline>
 </glyph>

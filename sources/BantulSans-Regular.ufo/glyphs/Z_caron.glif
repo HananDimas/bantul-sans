@@ -8,34 +8,40 @@
   <outline>
     <contour>
       <point x="37.2" y="0.0" type="line"/>
-      <point x="37.2" y="69.6" type="line"/>
-      <point x="596.0" y="69.6" type="line"/>
       <point x="596.0" y="0.0" type="line"/>
+      <point x="596.0" y="69.6" type="line"/>
+      <point x="37.2" y="69.6" type="line"/>
     </contour>
     <contour>
       <point x="42.8" y="630.4" type="line"/>
-      <point x="42.8" y="700.0" type="line"/>
-      <point x="590.4" y="700.0" type="line"/>
       <point x="590.4" y="630.4" type="line"/>
+      <point x="590.4" y="700.0" type="line"/>
+      <point x="42.8" y="700.0" type="line"/>
     </contour>
     <contour>
       <point x="37.2" y="62.64" type="line"/>
-      <point x="37.2" y="69.6" type="line"/>
-      <point x="487.82" y="630.4" type="line"/>
-      <point x="487.82" y="637.36" type="line"/>
-      <point x="590.4" y="637.36" type="line"/>
-      <point x="590.4" y="630.4" type="line"/>
-      <point x="139.78" y="69.6" type="line"/>
       <point x="139.78" y="62.64" type="line"/>
+      <point x="139.78" y="69.6" type="line"/>
+      <point x="590.4" y="630.4" type="line"/>
+      <point x="590.4" y="637.36" type="line"/>
+      <point x="487.82" y="637.36" type="line"/>
+      <point x="487.82" y="630.4" type="line"/>
+      <point x="37.2" y="69.6" type="line"/>
     </contour>
     <contour>
       <point x="166.2" y="892.4" type="line"/>
-      <point x="239.8" y="892.4" type="line"/>
-      <point x="316.6" y="816.0" type="line"/>
-      <point x="393.4" y="892.4" type="line"/>
-      <point x="467.0" y="892.4" type="line"/>
-      <point x="353.4" y="753.2" type="line"/>
       <point x="279.8" y="753.2" type="line"/>
+      <point x="353.4" y="753.2" type="line"/>
+      <point x="467.0" y="892.4" type="line"/>
+      <point x="393.4" y="892.4" type="line"/>
+      <point x="316.6" y="816.0" type="line"/>
+      <point x="239.8" y="892.4" type="line"/>
     </contour>
   </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
 </glyph>

@@ -5,27 +5,33 @@
   <outline>
     <contour>
       <point x="56.7" y="0.0" type="line"/>
-      <point x="56.7" y="700.0" type="line"/>
-      <point x="226.7" y="700.0" type="line"/>
       <point x="226.7" y="0.0" type="line"/>
+      <point x="226.7" y="700.0" type="line"/>
+      <point x="56.7" y="700.0" type="line"/>
     </contour>
     <contour>
       <point x="526.7" y="0.0" type="line"/>
-      <point x="526.7" y="700.0" type="line"/>
-      <point x="696.7" y="700.0" type="line"/>
       <point x="696.7" y="0.0" type="line"/>
+      <point x="696.7" y="700.0" type="line"/>
+      <point x="526.7" y="700.0" type="line"/>
     </contour>
     <contour>
       <point x="141.7" y="310.0" type="line"/>
-      <point x="141.7" y="446.0" type="line"/>
-      <point x="611.7" y="446.0" type="line"/>
       <point x="611.7" y="310.0" type="line"/>
+      <point x="611.7" y="446.0" type="line"/>
+      <point x="141.7" y="446.0" type="line"/>
     </contour>
     <contour>
       <point x="12.7" y="502.88" type="line"/>
-      <point x="12.7" y="617.12" type="line"/>
-      <point x="740.7" y="617.12" type="line"/>
       <point x="740.7" y="502.88" type="line"/>
+      <point x="740.7" y="617.12" type="line"/>
+      <point x="12.7" y="617.12" type="line"/>
     </contour>
   </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
 </glyph>
