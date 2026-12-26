@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresis" format="2">
+  <advance width="416"/>
+  <unicode hex="00A8"/>
+  <outline>
+    <contour>
+      <point x="60.0" y="648.0" type="curve"/>
+      <point x="60.0" y="672.74"/>
+      <point x="80.06" y="692.8"/>
+      <point x="104.8" y="692.8" type="curve"/>
+      <point x="129.54" y="692.8"/>
+      <point x="149.6" y="672.74"/>
+      <point x="149.6" y="648.0" type="curve"/>
+      <point x="149.6" y="623.26"/>
+      <point x="129.54" y="603.2"/>
+      <point x="104.8" y="603.2" type="curve"/>
+      <point x="80.06" y="603.2"/>
+      <point x="60.0" y="623.26"/>
+    </contour>
+    <contour>
+      <point x="266.4" y="648.0" type="curve"/>
+      <point x="266.4" y="672.74"/>
+      <point x="286.46" y="692.8"/>
+      <point x="311.2" y="692.8" type="curve"/>
+      <point x="335.94" y="692.8"/>
+      <point x="356.0" y="672.74"/>
+      <point x="356.0" y="648.0" type="curve"/>
+      <point x="356.0" y="623.26"/>
+      <point x="335.94" y="603.2"/>
+      <point x="311.2" y="603.2" type="curve"/>
+      <point x="286.46" y="603.2"/>
+      <point x="266.4" y="623.26"/>
+    </contour>
+  </outline>
+</glyph>

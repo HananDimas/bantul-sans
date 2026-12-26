@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ydieresis" format="2">
+  <advance width="718"/>
+  <unicode hex="0178"/>
+  <anchor x="359" y="346" name="top"/>
+  <anchor x="359" y="0" name="bottom"/>
+  <anchor x="576" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="274.0" y="0.0" type="line"/>
+      <point x="274.0" y="282.0" type="line"/>
+      <point x="444.0" y="282.0" type="line"/>
+      <point x="444.0" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="264.64" y="252.0" type="line"/>
+      <point x="6.0" y="700.0" type="line"/>
+      <point x="194.71" y="700.0" type="line"/>
+      <point x="453.36" y="252.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="264.64" y="252.0" type="line"/>
+      <point x="523.29" y="700.0" type="line"/>
+      <point x="712.0" y="700.0" type="line"/>
+      <point x="453.36" y="252.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="171.0" y="814.0" type="curve"/>
+      <point x="171.0" y="853.77"/>
+      <point x="203.23" y="886.0"/>
+      <point x="243.0" y="886.0" type="curve"/>
+      <point x="282.77" y="886.0"/>
+      <point x="315.0" y="853.77"/>
+      <point x="315.0" y="814.0" type="curve"/>
+      <point x="315.0" y="774.23"/>
+      <point x="282.77" y="742.0"/>
+      <point x="243.0" y="742.0" type="curve"/>
+      <point x="203.23" y="742.0"/>
+      <point x="171.0" y="774.23"/>
+    </contour>
+    <contour>
+      <point x="403.0" y="814.0" type="curve"/>
+      <point x="403.0" y="853.77"/>
+      <point x="435.23" y="886.0"/>
+      <point x="475.0" y="886.0" type="curve"/>
+      <point x="514.77" y="886.0"/>
+      <point x="547.0" y="853.77"/>
+      <point x="547.0" y="814.0" type="curve"/>
+      <point x="547.0" y="774.23"/>
+      <point x="514.77" y="742.0"/>
+      <point x="475.0" y="742.0" type="curve"/>
+      <point x="435.23" y="742.0"/>
+      <point x="403.0" y="774.23"/>
+    </contour>
+  </outline>
+</glyph>

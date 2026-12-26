@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="idieresis" format="2">
+  <advance width="296"/>
+  <unicode hex="00EF"/>
+  <anchor x="148" y="151" name="top"/>
+  <anchor x="148" y="0" name="bottom"/>
+  <anchor x="152" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="109.24" y="0.0" type="line"/>
+      <point x="109.24" y="532.0" type="line"/>
+      <point x="186.44" y="532.0" type="line"/>
+      <point x="186.44" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="-0.16" y="648.0" type="curve"/>
+      <point x="-0.16" y="672.74"/>
+      <point x="19.9" y="692.8"/>
+      <point x="44.64" y="692.8" type="curve"/>
+      <point x="69.38" y="692.8"/>
+      <point x="89.44" y="672.74"/>
+      <point x="89.44" y="648.0" type="curve"/>
+      <point x="89.44" y="623.26"/>
+      <point x="69.38" y="603.2"/>
+      <point x="44.64" y="603.2" type="curve"/>
+      <point x="19.9" y="603.2"/>
+      <point x="-0.16" y="623.26"/>
+    </contour>
+    <contour>
+      <point x="206.24" y="648.0" type="curve"/>
+      <point x="206.24" y="672.74"/>
+      <point x="226.3" y="692.8"/>
+      <point x="251.04" y="692.8" type="curve"/>
+      <point x="275.78" y="692.8"/>
+      <point x="295.84" y="672.74"/>
+      <point x="295.84" y="648.0" type="curve"/>
+      <point x="295.84" y="623.26"/>
+      <point x="275.78" y="603.2"/>
+      <point x="251.04" y="603.2" type="curve"/>
+      <point x="226.3" y="603.2"/>
+      <point x="206.24" y="623.26"/>
+    </contour>
+  </outline>
+</glyph>

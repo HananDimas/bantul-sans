@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ntilde" format="2">
+  <advance width="772"/>
+  <unicode hex="00D1"/>
+  <anchor x="386" y="334" name="top"/>
+  <anchor x="386" y="0" name="bottom"/>
+  <anchor x="582" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="54.0" y="0.0" type="line"/>
+      <point x="54.0" y="700.0" type="line"/>
+      <point x="224.0" y="700.0" type="line"/>
+      <point x="224.0" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="548.0" y="0.0" type="line"/>
+      <point x="548.0" y="700.0" type="line"/>
+      <point x="718.0" y="700.0" type="line"/>
+      <point x="718.0" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="519.91" y="0.0" type="line"/>
+      <point x="54.0" y="700.0" type="line"/>
+      <point x="252.09" y="700.0" type="line"/>
+      <point x="718.0" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="245.54" y="758.4" type="curve"/>
+      <point x="154.46" y="785.6" type="line"/>
+      <point x="172.97" y="835.2"/>
+      <point x="213.21" y="866.21"/>
+      <point x="265.64" y="872.61" type="curve"/>
+      <point x="317.25" y="878.82"/>
+      <point x="369.52" y="860.09"/>
+      <point x="413.04" y="833.53" type="curve"/>
+      <point x="434.84" y="820.23"/>
+      <point x="467.16" y="805.45"/>
+      <point x="493.49" y="808.61" type="curve"/>
+      <point x="511.08" y="810.76"/>
+      <point x="520.44" y="821.45"/>
+      <point x="526.46" y="837.6" type="curve"/>
+      <point x="617.54" y="810.4" type="line"/>
+      <point x="599.03" y="760.8"/>
+      <point x="558.79" y="729.79"/>
+      <point x="506.36" y="723.39" type="curve"/>
+      <point x="454.75" y="717.18"/>
+      <point x="402.48" y="735.91"/>
+      <point x="358.96" y="762.47" type="curve"/>
+      <point x="337.16" y="775.77"/>
+      <point x="304.84" y="790.55"/>
+      <point x="278.51" y="787.39" type="curve"/>
+      <point x="260.92" y="785.24"/>
+      <point x="251.56" y="774.55"/>
+    </contour>
+  </outline>
+</glyph>

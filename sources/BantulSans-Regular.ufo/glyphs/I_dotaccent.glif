@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Idotaccent" format="2">
+  <advance width="228"/>
+  <unicode hex="0130"/>
+  <anchor x="114" y="313" name="top"/>
+  <anchor x="114" y="0" name="bottom"/>
+  <anchor x="118" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="73.2" y="0.0" type="line"/>
+      <point x="73.2" y="700.0" type="line"/>
+      <point x="154.4" y="700.0" type="line"/>
+      <point x="154.4" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="65.0" y="806.0" type="curve"/>
+      <point x="65.0" y="832.95"/>
+      <point x="86.85" y="854.8"/>
+      <point x="113.8" y="854.8" type="curve"/>
+      <point x="140.75" y="854.8"/>
+      <point x="162.6" y="832.95"/>
+      <point x="162.6" y="806.0" type="curve"/>
+      <point x="162.6" y="779.05"/>
+      <point x="140.75" y="757.2"/>
+      <point x="113.8" y="757.2" type="curve"/>
+      <point x="86.85" y="757.2"/>
+      <point x="65.0" y="779.05"/>
+    </contour>
+  </outline>
+</glyph>

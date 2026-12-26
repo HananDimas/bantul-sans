@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Egrave" format="2">
+  <advance width="565"/>
+  <unicode hex="00C8"/>
+  <anchor x="311" y="351" name="top"/>
+  <anchor x="311" y="0" name="bottom"/>
+  <anchor x="402" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="73.2" y="0.0" type="line"/>
+      <point x="73.2" y="700.0" type="line"/>
+      <point x="154.4" y="700.0" type="line"/>
+      <point x="154.4" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="113.8" y="0.0" type="line"/>
+      <point x="113.8" y="69.6" type="line"/>
+      <point x="529.6" y="69.6" type="line"/>
+      <point x="529.6" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="113.8" y="630.4" type="line"/>
+      <point x="113.8" y="700.0" type="line"/>
+      <point x="529.6" y="700.0" type="line"/>
+      <point x="529.6" y="630.4" type="line"/>
+    </contour>
+    <contour>
+      <point x="113.8" y="343.2" type="line"/>
+      <point x="113.8" y="412.8" type="line"/>
+      <point x="465.7" y="412.8" type="line"/>
+      <point x="465.7" y="343.2" type="line"/>
+    </contour>
+    <contour>
+      <point x="377.73" y="753.2" type="line"/>
+      <point x="308.53" y="753.2" type="line"/>
+      <point x="219.33" y="892.4" type="line"/>
+      <point x="301.73" y="892.4" type="line"/>
+    </contour>
+  </outline>
+</glyph>

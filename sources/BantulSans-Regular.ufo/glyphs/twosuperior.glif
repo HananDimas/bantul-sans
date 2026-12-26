@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="twosuperior" format="2">
+  <advance width="329"/>
+  <unicode hex="00B2"/>
+  <outline>
+    <contour>
+      <point x="19.2" y="280.0" type="line"/>
+      <point x="19.2" y="320.08" type="line"/>
+      <point x="310.08" y="320.08" type="line"/>
+      <point x="310.08" y="280.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="65.69" y="599.85" type="curve"/>
+      <point x="20.72" y="610.84" type="line"/>
+      <point x="29.08" y="639.26"/>
+      <point x="46.8" y="663.39"/>
+      <point x="70.86" y="680.56" type="curve"/>
+      <point x="96.58" y="698.86"/>
+      <point x="127.37" y="707.78"/>
+      <point x="158.83" y="707.8" type="curve"/>
+      <point x="196.88" y="707.77"/>
+      <point x="234.39" y="695.45"/>
+      <point x="262.98" y="669.9" type="curve"/>
+      <point x="290.03" y="645.65"/>
+      <point x="305.49" y="612.54"/>
+      <point x="305.52" y="576.1" type="curve"/>
+      <point x="305.5" y="543.93"/>
+      <point x="293.33" y="513.37"/>
+      <point x="276.16" y="486.62" type="curve"/>
+      <point x="256.07" y="455.37"/>
+      <point x="228.72" y="428.27"/>
+      <point x="199.59" y="405.43" type="curve"/>
+      <point x="49.53" y="287.85" type="line"/>
+      <point x="19.2" y="320.08" type="line"/>
+      <point x="169.25" y="437.65" type="line"/>
+      <point x="194.48" y="457.43"/>
+      <point x="218.58" y="481.02"/>
+      <point x="235.99" y="508.1" type="curve"/>
+      <point x="248.92" y="528.25"/>
+      <point x="258.94" y="551.8"/>
+      <point x="258.96" y="576.1" type="curve"/>
+      <point x="258.94" y="600.79"/>
+      <point x="248.73" y="623.12"/>
+      <point x="230.38" y="639.57" type="curve"/>
+      <point x="210.73" y="657.13"/>
+      <point x="184.93" y="665.3"/>
+      <point x="158.83" y="665.32" type="curve"/>
+      <point x="137.6" y="665.31"/>
+      <point x="116.89" y="659.44"/>
+      <point x="99.52" y="647.08" type="curve"/>
+      <point x="83.22" y="635.45"/>
+      <point x="71.35" y="619.09"/>
+    </contour>
+  </outline>
+</glyph>

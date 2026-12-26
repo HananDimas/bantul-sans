@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="R.ss03" format="2">
+  <advance width="644"/>
+  <outline>
+    <contour>
+      <point x="78.0" y="0.0" type="line"/>
+      <point x="78.0" y="700.0" type="line"/>
+      <point x="137.0" y="700.0" type="line"/>
+      <point x="137.0" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="101.6" y="647.0" type="line"/>
+      <point x="101.6" y="700.0" type="line"/>
+      <point x="403.01" y="700.0" type="line"/>
+      <point x="459.73" y="699.96"/>
+      <point x="513.83" y="679.17"/>
+      <point x="554.15" y="638.91" type="curve"/>
+      <point x="593.38" y="599.62"/>
+      <point x="613.96" y="547.37"/>
+      <point x="614.0" y="492.0" type="curve"/>
+      <point x="613.96" y="436.63"/>
+      <point x="593.38" y="384.38"/>
+      <point x="554.15" y="345.09" type="curve"/>
+      <point x="513.83" y="304.83"/>
+      <point x="459.73" y="284.04"/>
+      <point x="403.0" y="284.0" type="curve"/>
+      <point x="101.6" y="284.0" type="line"/>
+      <point x="101.6" y="337.0" type="line"/>
+      <point x="402.99" y="337.0" type="line"/>
+      <point x="443.47" y="337.03"/>
+      <point x="481.51" y="351.8"/>
+      <point x="510.26" y="380.5" type="curve"/>
+      <point x="539.98" y="410.27"/>
+      <point x="554.97" y="450.17"/>
+      <point x="555.0" y="492.0" type="curve"/>
+      <point x="554.97" y="533.83"/>
+      <point x="539.98" y="573.73"/>
+      <point x="510.26" y="603.5" type="curve"/>
+      <point x="481.51" y="632.2"/>
+      <point x="443.47" y="646.97"/>
+      <point x="403.0" y="647.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="552.23" y="0.0" type="line"/>
+      <point x="313.84" y="310.5" type="line"/>
+      <point x="383.61" y="310.5" type="line"/>
+      <point x="622.0" y="0.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1ECB.dotless" format="2">
+  <advance width="212"/>
+  <anchor x="106" y="0" name="top"/>
+  <anchor x="106" y="0" name="bottom"/>
+  <anchor x="109" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="78.0" y="0.0" type="line"/>
+      <point x="78.0" y="532.0" type="line"/>
+      <point x="134.0" y="532.0" type="line"/>
+      <point x="134.0" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="66.0" y="-106.0" type="curve"/>
+      <point x="66.0" y="-83.91"/>
+      <point x="83.91" y="-66.0"/>
+      <point x="106.0" y="-66.0" type="curve"/>
+      <point x="128.09" y="-66.0"/>
+      <point x="146.0" y="-83.91"/>
+      <point x="146.0" y="-106.0" type="curve"/>
+      <point x="146.0" y="-128.09"/>
+      <point x="128.09" y="-146.0"/>
+      <point x="106.0" y="-146.0" type="curve"/>
+      <point x="83.91" y="-146.0"/>
+      <point x="66.0" y="-128.09"/>
+    </contour>
+  </outline>
+</glyph>

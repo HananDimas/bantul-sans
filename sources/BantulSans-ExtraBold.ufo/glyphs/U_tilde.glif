@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Utilde" format="2">
+  <advance width="737"/>
+  <unicode hex="0168"/>
+  <anchor x="368" y="334" name="top"/>
+  <anchor x="368" y="0" name="bottom"/>
+  <anchor x="406" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="51.3" y="700.0" type="line"/>
+      <point x="221.3" y="700.0" type="line"/>
+      <point x="221.3" y="266.01" type="line"/>
+      <point x="221.33" y="226.12"/>
+      <point x="237.0" y="189.17"/>
+      <point x="266.7" y="162.37" type="curve"/>
+      <point x="294.82" y="137.08"/>
+      <point x="330.75" y="125.02"/>
+      <point x="368.29" y="125.0" type="curve"/>
+      <point x="405.85" y="125.02"/>
+      <point x="441.78" y="137.08"/>
+      <point x="469.9" y="162.37" type="curve"/>
+      <point x="499.6" y="189.17"/>
+      <point x="515.27" y="226.12"/>
+      <point x="515.3" y="266.0" type="curve"/>
+      <point x="515.3" y="700.0" type="line"/>
+      <point x="685.3" y="700.0" type="line"/>
+      <point x="685.3" y="265.99" type="line"/>
+      <point x="685.23" y="190.51"/>
+      <point x="652.79" y="122.39"/>
+      <point x="597.01" y="72.07" type="curve"/>
+      <point x="534.58" y="15.91"/>
+      <point x="451.55" y="-10.94"/>
+      <point x="368.29" y="-11.0" type="curve"/>
+      <point x="285.05" y="-10.94"/>
+      <point x="202.02" y="15.91"/>
+      <point x="139.59" y="72.07" type="curve"/>
+      <point x="83.81" y="122.39"/>
+      <point x="51.37" y="190.51"/>
+      <point x="51.3" y="266.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="227.84" y="758.4" type="curve"/>
+      <point x="136.76" y="785.6" type="line"/>
+      <point x="155.27" y="835.2"/>
+      <point x="195.51" y="866.21"/>
+      <point x="247.94" y="872.61" type="curve"/>
+      <point x="299.55" y="878.82"/>
+      <point x="351.82" y="860.09"/>
+      <point x="395.34" y="833.53" type="curve"/>
+      <point x="417.14" y="820.23"/>
+      <point x="449.46" y="805.45"/>
+      <point x="475.79" y="808.61" type="curve"/>
+      <point x="493.38" y="810.76"/>
+      <point x="502.74" y="821.45"/>
+      <point x="508.76" y="837.6" type="curve"/>
+      <point x="599.84" y="810.4" type="line"/>
+      <point x="581.33" y="760.8"/>
+      <point x="541.09" y="729.79"/>
+      <point x="488.66" y="723.39" type="curve"/>
+      <point x="437.05" y="717.18"/>
+      <point x="384.78" y="735.91"/>
+      <point x="341.26" y="762.47" type="curve"/>
+      <point x="319.46" y="775.77"/>
+      <point x="287.14" y="790.55"/>
+      <point x="260.81" y="787.39" type="curve"/>
+      <point x="243.22" y="785.24"/>
+      <point x="233.86" y="774.55"/>
+    </contour>
+  </outline>
+</glyph>

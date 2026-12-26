@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="300" maximum="800" default="400"/>
+  </axes>
+  <sources>
+    <source filename="BantulSans-Light.ufo" name="Bantul Sans Light" familyname="Bantul Sans" stylename="Light">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </source>
+    <source filename="BantulSans-Regular.ufo" name="Bantul Sans Regular" familyname="Bantul Sans" stylename="Regular">
+      <info copy="1"/>
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="BantulSans-ExtraBold.ufo" name="Bantul Sans ExtraBold" familyname="Bantul Sans" stylename="ExtraBold">
+      <location>
+        <dimension name="Weight" xvalue="800"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance familyname="Bantul Sans" stylename="Light" filename="instance_ufos/BantulSans-Light.ufo" postscriptfontname="BantulSans-Light">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </instance>
+    <instance familyname="Bantul Sans" stylename="Regular" filename="instance_ufos/BantulSans-Regular.ufo" postscriptfontname="BantulSans-Regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </instance>
+    <instance familyname="Bantul Sans" stylename="Medium" filename="instance_ufos/BantulSans-Medium.ufo" postscriptfontname="BantulSans-Medium">
+      <location>
+        <dimension name="Weight" xvalue="500"/>
+      </location>
+    </instance>
+    <instance familyname="Bantul Sans" stylename="SemiBold" filename="instance_ufos/BantulSans-SemiBold.ufo" postscriptfontname="BantulSans-SemiBold">
+      <location>
+        <dimension name="Weight" xvalue="600"/>
+      </location>
+    </instance>
+    <instance familyname="Bantul Sans" stylename="Bold" filename="instance_ufos/BantulSans-Bold.ufo" postscriptfontname="BantulSans-Bold">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </instance>
+    <instance familyname="Bantul Sans" stylename="ExtraBold" filename="instance_ufos/BantulSans-ExtraBold.ufo" postscriptfontname="BantulSans-ExtraBold">
+      <location>
+        <dimension name="Weight" xvalue="800"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

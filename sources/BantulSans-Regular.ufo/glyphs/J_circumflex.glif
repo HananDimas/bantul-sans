@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Jcircumflex" format="2">
+  <advance width="538"/>
+  <unicode hex="0134"/>
+  <anchor x="424" y="351" name="top"/>
+  <anchor x="424" y="0" name="bottom"/>
+  <anchor x="400" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="383.59" y="700.0" type="line"/>
+      <point x="464.79" y="700.0" type="line"/>
+      <point x="464.79" y="217.0" type="line"/>
+      <point x="464.75" y="155.9"/>
+      <point x="441.7" y="98.86"/>
+      <point x="397.83" y="56.1" type="curve"/>
+      <point x="351.61" y="11.19"/>
+      <point x="289.66" y="-10.95"/>
+      <point x="225.65" y="-11.0" type="curve"/>
+      <point x="181.93" y="-10.97"/>
+      <point x="139.4" y="0.78"/>
+      <point x="102.7" y="24.74" type="curve"/>
+      <point x="68.52" y="47.1"/>
+      <point x="41.93" y="78.44"/>
+      <point x="25.2" y="115.67" type="curve"/>
+      <point x="100.99" y="140.66" type="line"/>
+      <point x="112.04" y="116.05"/>
+      <point x="129.29" y="94.89"/>
+      <point x="151.93" y="80.09" type="curve"/>
+      <point x="174.08" y="65.63"/>
+      <point x="199.27" y="58.61"/>
+      <point x="225.65" y="58.6" type="curve"/>
+      <point x="267.33" y="58.63"/>
+      <point x="306.81" y="72.87"/>
+      <point x="336.9" y="102.11" type="curve"/>
+      <point x="368.13" y="132.54"/>
+      <point x="383.56" y="173.69"/>
+      <point x="383.59" y="217.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="273.79" y="753.2" type="line"/>
+      <point x="387.39" y="892.4" type="line"/>
+      <point x="460.99" y="892.4" type="line"/>
+      <point x="574.59" y="753.2" type="line"/>
+      <point x="500.99" y="753.2" type="line"/>
+      <point x="424.19" y="829.6" type="line"/>
+      <point x="347.39" y="753.2" type="line"/>
+    </contour>
+  </outline>
+</glyph>

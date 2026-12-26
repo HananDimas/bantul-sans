@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="wacute" format="2">
+  <advance width="884"/>
+  <unicode hex="1E83"/>
+  <anchor x="442" y="180" name="top"/>
+  <anchor x="442" y="0" name="bottom"/>
+  <anchor x="748" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="185.52" y="0.0" type="line"/>
+      <point x="6.0" y="532.0" type="line"/>
+      <point x="156.72" y="532.0" type="line"/>
+      <point x="336.24" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="185.52" y="0.0" type="line"/>
+      <point x="365.05" y="532.0" type="line"/>
+      <point x="515.77" y="532.0" type="line"/>
+      <point x="336.24" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="547.76" y="0.0" type="line"/>
+      <point x="368.23" y="532.0" type="line"/>
+      <point x="518.95" y="532.0" type="line"/>
+      <point x="698.48" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="547.76" y="0.0" type="line"/>
+      <point x="727.28" y="532.0" type="line"/>
+      <point x="878.0" y="532.0" type="line"/>
+      <point x="698.48" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="354.0" y="584.0" type="line"/>
+      <point x="422.0" y="720.0" type="line"/>
+      <point x="562.0" y="720.0" type="line"/>
+      <point x="468.0" y="584.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

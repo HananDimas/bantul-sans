@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ycircumflex" format="2">
+  <advance width="718"/>
+  <unicode hex="0176"/>
+  <anchor x="359" y="330" name="top"/>
+  <anchor x="359" y="0" name="bottom"/>
+  <anchor x="576" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="274.0" y="0.0" type="line"/>
+      <point x="274.0" y="282.0" type="line"/>
+      <point x="444.0" y="282.0" type="line"/>
+      <point x="444.0" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="264.64" y="252.0" type="line"/>
+      <point x="6.0" y="700.0" type="line"/>
+      <point x="194.71" y="700.0" type="line"/>
+      <point x="453.36" y="252.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="264.64" y="252.0" type="line"/>
+      <point x="523.29" y="700.0" type="line"/>
+      <point x="712.0" y="700.0" type="line"/>
+      <point x="453.36" y="252.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="175.0" y="734.0" type="line"/>
+      <point x="299.0" y="870.0" type="line"/>
+      <point x="419.0" y="870.0" type="line"/>
+      <point x="543.0" y="734.0" type="line"/>
+      <point x="423.0" y="734.0" type="line"/>
+      <point x="359.0" y="804.0" type="line"/>
+      <point x="295.0" y="734.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

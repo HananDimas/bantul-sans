@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zdotaccent" format="2">
+  <advance width="662"/>
+  <unicode hex="017B"/>
+  <anchor x="331" y="366" name="top"/>
+  <anchor x="331" y="0" name="bottom"/>
+  <anchor x="500" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="26.0" y="0.0" type="line"/>
+      <point x="26.0" y="136.0" type="line"/>
+      <point x="636.0" y="136.0" type="line"/>
+      <point x="636.0" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="30.0" y="564.0" type="line"/>
+      <point x="30.0" y="700.0" type="line"/>
+      <point x="632.0" y="700.0" type="line"/>
+      <point x="632.0" y="564.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="26.0" y="122.4" type="line"/>
+      <point x="26.0" y="136.0" type="line"/>
+      <point x="407.73" y="564.0" type="line"/>
+      <point x="407.73" y="577.6" type="line"/>
+      <point x="632.0" y="577.6" type="line"/>
+      <point x="632.0" y="564.0" type="line"/>
+      <point x="250.27" y="136.0" type="line"/>
+      <point x="250.27" y="122.4" type="line"/>
+    </contour>
+    <contour>
+      <point x="247.0" y="822.0" type="curve"/>
+      <point x="247.0" y="868.39"/>
+      <point x="284.61" y="906.0"/>
+      <point x="331.0" y="906.0" type="curve"/>
+      <point x="377.39" y="906.0"/>
+      <point x="415.0" y="868.39"/>
+      <point x="415.0" y="822.0" type="curve"/>
+      <point x="415.0" y="775.61"/>
+      <point x="377.39" y="738.0"/>
+      <point x="331.0" y="738.0" type="curve"/>
+      <point x="284.61" y="738.0"/>
+      <point x="247.0" y="775.61"/>
+    </contour>
+  </outline>
+</glyph>

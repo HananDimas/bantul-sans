@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tilde" format="2">
+  <advance width="583"/>
+  <unicode hex="02DC"/>
+  <outline>
+    <contour>
+      <point x="151.07" y="608.4" type="curve"/>
+      <point x="60.0" y="635.6" type="line"/>
+      <point x="78.5" y="685.2"/>
+      <point x="118.75" y="716.21"/>
+      <point x="171.18" y="722.61" type="curve"/>
+      <point x="222.79" y="728.82"/>
+      <point x="275.05" y="710.09"/>
+      <point x="318.58" y="683.53" type="curve"/>
+      <point x="340.37" y="670.23"/>
+      <point x="372.69" y="655.45"/>
+      <point x="399.03" y="658.61" type="curve"/>
+      <point x="416.62" y="660.76"/>
+      <point x="425.97" y="671.45"/>
+      <point x="432.0" y="687.6" type="curve"/>
+      <point x="523.07" y="660.4" type="line"/>
+      <point x="504.57" y="610.8"/>
+      <point x="464.32" y="579.79"/>
+      <point x="411.89" y="573.39" type="curve"/>
+      <point x="360.28" y="567.18"/>
+      <point x="308.02" y="585.91"/>
+      <point x="264.49" y="612.47" type="curve"/>
+      <point x="242.7" y="625.77"/>
+      <point x="210.38" y="640.55"/>
+      <point x="184.04" y="637.39" type="curve"/>
+      <point x="166.45" y="635.24"/>
+      <point x="157.1" y="624.55"/>
+    </contour>
+  </outline>
+</glyph>

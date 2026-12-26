@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ygrave" format="2">
+  <advance width="526"/>
+  <unicode hex="1EF3"/>
+  <anchor x="263" y="193" name="top"/>
+  <anchor x="263" y="-165" name="bottom"/>
+  <anchor x="450" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="223.56" y="0.0" type="line"/>
+      <point x="14.0" y="532.0" type="line"/>
+      <point x="92.87" y="532.0" type="line"/>
+      <point x="302.44" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="223.56" y="0.0" type="line"/>
+      <point x="433.13" y="532.0" type="line"/>
+      <point x="512.0" y="532.0" type="line"/>
+      <point x="302.44" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="142.81" y="-205.0" type="line"/>
+      <point x="239.32" y="40.0" type="line"/>
+      <point x="318.19" y="40.0" type="line"/>
+      <point x="221.68" y="-205.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="330.2" y="595.2" type="line"/>
+      <point x="261.0" y="595.2" type="line"/>
+      <point x="171.8" y="734.4" type="line"/>
+      <point x="254.2" y="734.4" type="line"/>
+    </contour>
+  </outline>
+</glyph>

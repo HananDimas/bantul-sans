@@ -1,7 +1,7 @@
-/* Bantul Sans 1.301: satu file untuk semua ketebalan 300 sampai 800 */
+/* Bantul Sans 1.302: satu file untuk semua ketebalan 300 sampai 800 */
 @font-face {
   font-family: "Bantul Sans";
-  src: url("fonts/BantulSans-Variable.woff2") format("woff2");
+  src: url("../fonts/webfonts/BantulSans-Variable.woff2") format("woff2");
   font-weight: 300 800;
   font-style: normal;
   font-display: swap;
