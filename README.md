@@ -29,7 +29,7 @@ Install the files in `fonts/ttf`, **or** the one in `fonts/variable`. Do not ins
 ## Use on the web
  
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/NAMA-AKUN/bantul-sans@main/web/bantul-sans.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/HananDimas/bantul-sans@main/web/bantul-sans.css">
 ```
  
 ```css
